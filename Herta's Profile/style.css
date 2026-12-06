@@ -1,0 +1,58 @@
+body{
+    background: linear-gradient(135deg, #F4F3F8 0%, #A78BFF 100%);
+}
+
+section .content{
+    color:#A78BFF;
+    font-family: "Darumadrop One";
+    font-size: 16px;
+   
+    border: mediumpurple 3px solid;
+   
+
+}
+
+section .content pre{
+    color:#A78BFF;
+    font-family: "Darumadrop One";
+    font-size: 16px;
+     
+}
+
+
+section .content img{
+    float: left;
+    height: 320px;
+    overflow:hidden;
+}
+
+h2{
+    font-family: verdana,arial;
+    text-align: center;
+    text-shadow: 7px 8px 10px;
+    font-family:"Darumadrop One";
+}
+
+
+
+
+
+header{
+     margin:0px;
+     text-align:center;
+}
+
+
+
+#trailer{
+    margin: auto;
+    display:block;
+    width: 1000px;
+}
+
+#Heading{
+    font-family:"Darumadrop One";
+    text-align: center;
+}
+
+
